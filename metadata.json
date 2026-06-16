@@ -1,0 +1,6 @@
+{
+  "name": "Sumon Enterprise",
+  "description": "Official corporate website of Sumon Enterprise - Leading DGTB/CMTB Contractor, Global Sourcing & Importing Partner, and Technology Solutions provider in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
